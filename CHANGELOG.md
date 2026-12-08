@@ -1,5 +1,9 @@
 # Journal des versions
 
+## 1.3.2 — 2026-12-08
+
+- Moteur mis à jour : Firefox ESR 153.9.0 (correctifs de sécurité).
+
 ## 1.3.1 — 2026-11-24
 
 - Moteur mis à jour : Firefox ESR 153.8.0 (correctifs de sécurité).
