@@ -1,5 +1,10 @@
 # Journal des versions
 
+## 1.3.3 — 2026-12-22
+
+- **Extensions réparées (Windows, Linux et macOS)** : après le premier redémarrage, les icônes d'extensions devenaient des zones vides et les extensions ne fonctionnaient plus. NounoursBrowser effaçait par erreur leur identifiant interne à chaque lancement. Les profils déjà touchés sont réparés automatiquement.
+- Les réglages des extensions sont désormais conservés d'un lancement à l'autre. Ceux perdus avec les versions précédentes sont à refaire une fois.
+
 ## 1.3.2 — 2026-12-08
 
 - Moteur mis à jour : Firefox ESR 153.9.0 (correctifs de sécurité).

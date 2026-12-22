@@ -18,7 +18,9 @@ user_pref("widget.macos.native-context-menus", true);
 user_pref("extensions.autoDisableScopes", 0);
 user_pref("extensions.enabledScopes", 15);
 // UUID fixe => l'adresse moz-extension:// de la page d'accueil est stable
-user_pref("extensions.webextensions.uuids", "{\"nounours-browser@didikaria.fr\":\"6e0b7d1a-4b1f-4c55-9a3e-d1d1ca71a2a0\"}");
+// (géré par engine-overlay/nounours.cfg). NE JAMAIS définir extensions.webextensions.uuids ici : user.js est
+// réappliqué à chaque lancement et effacerait l'identifiant de toutes les autres extensions (icônes vides,
+// réglages des extensions perdus).
 // Fonctionne uniquement sur Firefox ESR / Developer Edition / Nightly / non-brandé.
 // Avec Firefox « normal », l'extension doit être signée (voir README).
 user_pref("xpinstall.signatures.required", false);
